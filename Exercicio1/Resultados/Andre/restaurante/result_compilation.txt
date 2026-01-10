@@ -1,7 +1,0 @@
-restaurante.c: In function ‘leRestaurante’:
-restaurante.c:30:9: warning: unused variable ‘i’ [-Wunused-variable]
-   30 |     int i=0;
-      |         ^
-restaurante.c:29:10: warning: unused variable ‘letra’ [-Wunused-variable]
-   29 |     char letra,nome[32];
-      |          ^~~~~
